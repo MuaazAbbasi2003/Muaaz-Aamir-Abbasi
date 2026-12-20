@@ -62,7 +62,7 @@ my understanding of scalable infrastructure.
 
 ## Connect With Me
 
-[LinkedIn](www.linkedin.com/in/muaazaamirabbasi)
+[www.linkedin.com/in/muaazaamirabbasi]
 
 ---
 
