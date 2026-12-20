@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="assets/banner.png" alt="Muaaz Abbasi — DevOps Portfolio" width="100%">
+</p>
 <h1 align="center">Muaaz Aamir Abbasi</h1>
 
 <p align="center">
