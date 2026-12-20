@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Muaaz Abbasi DevOps Cloud Banner.png" alt="Muaaz Abbasi — DevOps Portfolio" width="100%">
+  <img src="assets/Muaaz%20Abbasi%20DevOps%20Cloud%20Banner.png" alt="Muaaz Abbasi — DevOps Portfolio" width="100%">
 </p>
 <h1 align="center">Muaaz Aamir Abbasi</h1>
 
